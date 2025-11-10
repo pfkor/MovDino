@@ -81,5 +81,3 @@ void file_print_field(FILE *file, Field *field, Field *canvas, Dino *dino){
         if (y+1 != field->height) fputc('\n', file);
     }
 }
-
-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
